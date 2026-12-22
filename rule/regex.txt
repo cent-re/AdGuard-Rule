@@ -1,4 +1,4 @@
-# Update time: 2026-12-22 04:39:49
+# Update time: 2026-12-22 13:03:00
 # Repo URL: AdGuard、AdGuardHome广告过滤规则合并/去重
 
 ###################################   合并/去重自以下规则   ####################################
@@ -63,6 +63,7 @@
 ||assoc-amazon.*^
 ||omgmta*.*^
 ||tuiguang.*^
+||adi*.cnool.net^
 ||tr.*.espmp-*fr.net^
 @@||profile*.se.360.cn^
 ||gostats.*^
@@ -79,6 +80,7 @@
 ||xn--xhq9mt12cf5v.*^
 ||qpb*.sohu.com^
 ||ad-*.com^
+||ads*-adnow.com^
 ||admob.*^
 ||impservice*.youdao.com^
 ||d*.ruiwen.com^
@@ -88,6 +90,7 @@
 ||adservice*.*^
 ||xn--wxtr9fwyxk9c.*^
 ||p*-ad-sign.byteimg.com^
+||at*.doubanio.com^
 ||same*.stockstar.com^
 ||gg*.miguvideo.com^
 ||dsp*.youdao.com^
@@ -119,7 +122,6 @@ analytics-*.aasaam.com
 ||collector-*.perimeterx.net^
 ||advert*.ultraweb.hu^
 ||log*-misc-lf.amemv.com^
-||stats2.*.fdnames.com^
 ||flipflapflo.
 ||gonews*.net^
 ||f-log-*.grammarly.io^
@@ -191,7 +193,6 @@ analytics-*.aasaam.com
 ||ir-new-cdn-eu-west-*-hb.rayjump.com^
 ||mediacontext.
 ||admulti.
-||stats-*.p2pnow.ru^
 ||logging.*.oci.oraclecloud.com^
 ||query*.petametrics.com^
 ||button.blogs.yandex.
@@ -370,7 +371,6 @@ analytics-*.aasaam.com
 ||adx-*.dbankedge.cn^
 ||pixel-*.rubiconproject.com^
 ||mcs-*.lemon8-app.com^
-||agatha-log-service-*.a.run.app^
 ||log-va*.capcutapi.com^
 ||track.tiara.
 ||orbit*.lun.ua^
@@ -419,7 +419,6 @@ analytics-*.aasaam.com
 ||api16-access-ttp*.tiktokpangle-b.us^
 ||rum*.a.trbcdn.net^
 ||analytics-api.dvdfab.
-||analytics-*-nfl.yinzcam.com^
 ||sdk-*.moengage.com^
 ||liveme-sensors-collect2-*.amazonaws.com^
 ||rtlog*.tiktokv.us^
@@ -476,7 +475,6 @@ analytics-*.aasaam.com
 ||px*.mediahills.ru^
 ||e.missav.
 ||log-*.isnssdk.com^
-||static*.365inews.com^
 ||ubacollect-*.cloud.dbankcloud.cn^
 ||appanalysis*.banggood.com^
 ||tw-726620180914.*.run.app^
@@ -525,6 +523,7 @@ analytics-*.aasaam.com
 ||dn*.ixinwei.com^
 ||sd.yhzzzs*.com^
 ||w*.*skwai.com^
+||analytics-*-nfl.yinzcam.com^
 ||ccm*.hamburg-magazin.de^
 ||ads*.dfiles.ru^
 ||stun.*.kugou.com^
@@ -534,6 +533,7 @@ analytics-*.aasaam.com
 ||collector-*.us.tvsquared.com^
 ||zazgbqg*.xyz^
 ||get*bannerads-6egeg2u34q-du.a.run.app^
+||stats2.*.fdnames.com^
 ||v*.denakop.com^
 ||ads*.zijieapi.com^
 ||opnked*.xyz^
@@ -544,7 +544,6 @@ analytics-*.aasaam.com
 ||n*adserv.com^
 ||zbc6hy*.live^
 ||analytics*.clickdimensions.com^
-||ads*-adnow.com^
 ||mobileanalytics.*.amazonaws.com^
 ||ads*.dfiles.eu^
 ||ads.*.yahoo.com^
@@ -557,7 +556,6 @@ analytics-*.aasaam.com
 ||fads*z.com^
 ||prod.*.publishers.advertising.a2z.com^
 ||display-ad-*.kgslb.com^
-||at*.doubanio.com^
 ||acr-*-prd.samsungcloud.tv^
 ||dm*.yxlady.com^
 ||ej1*.online^
@@ -597,9 +595,9 @@ analytics-*.aasaam.com
 ||matomo.*.vn^
 ||p26.gejulm*.com^
 ||adservice.google.*^
+||static*.365inews.com^
 ||ad.kisstvshow.*^
 ||widgets.*.webengage.com^
-||adi*.cnool.net^
 ||zabdybod*.club^
 ||ads*.depositfiles.com^
 ||ads*.depositfiles.org^
@@ -612,6 +610,7 @@ analytics-*.aasaam.com
 ||promo-*.vercel.app^
 ||163487*.qmgmw.com^
 ||tblog-*.kgslb.com^
+||agatha-log-service-*.a.run.app^
 ||cdn-adn-*.rayjump.com^
 ||zahrvfbd*.xyz^
 ||log-*.zadn.vn^
@@ -637,6 +636,7 @@ analytics-*.aasaam.com
 ||mads*z.com^
 ||gtlpa*.com^
 ||admicro*.vcmedia.vn^
+||stats-*.p2pnow.ru^
 ||ad-host-backup-*.*.aliyuncs.com^
 ||yhsfsdv*.com^
 ||thezbpe5*.xyz^
