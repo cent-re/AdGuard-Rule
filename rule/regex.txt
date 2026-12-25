@@ -1,4 +1,4 @@
-# Update time: 2026-12-25 12:05:03
+# Update time: 2026-12-26 02:10:35
 # Repo URL: AdGuard、AdGuardHome广告过滤规则合并/去重
 
 ###################################   合并/去重自以下规则   ####################################
@@ -133,6 +133,7 @@ analytics-*.aasaam.com
 ||putrr*.com^
 ||pijama.*.elasticbeanstalk.com^
 ||ad*.wisenut.co.kr^
+||ali-bj-pcdn-*.biliapi.net^
 ||tccd.douglas.
 ||device-metrics-us*.amazon.com^
 ||cnt.nuvid.
@@ -174,6 +175,7 @@ analytics-*.aasaam.com
 ||ad*.gyaloglo.hu^
 ||adverticum.*.hu^
 ||dw-informer-*.newsru.com^
+||ad*.zonaplus.tv^
 |piwik.
 ||production-adserver-*.amazonaws.com^
 ||cl*.k5a.io^
@@ -194,6 +196,7 @@ analytics-*.aasaam.com
 ||logging.*.oci.oraclecloud.com^
 ||query*.petametrics.com^
 ||button.blogs.yandex.
+||attr-logs.*.amazonaws.com^
 ||host*.rigbyandpeller.com^
 ||clickhouse-collector.*.prod.plat.agency^
 ||trck.*.prod-na.turntable.sonic.advertising.amazon.dev^
@@ -205,6 +208,7 @@ analytics-*.aasaam.com
 ||ulog-*.ksapisrv.com^
 ||mssdk*.zijieapi.com^
 ||log-v*-boot.capcutapi.com^
+||browser-intake-*-datadoghq.com^
 ||metrics*.fitanalytics.com^
 ||collector-*.px-cdn.net^
 ||ulog*.gifshow.com^
@@ -213,6 +217,7 @@ analytics-*.aasaam.com
 ||underclick.
 ||advertising.civitai.
 ||apiproxy-log-nlb-1f304af4d3ac01a4.elb.us-east-*.amazonaws.com^
+||batchlogging*-noneu.truecaller.com^
 ||apple-*.le.com^
 ||bc.geocities.
 ||tag-based.s3.*.amazonaws.com^
@@ -230,6 +235,7 @@ analytics-*.aasaam.com
 ||mon*-*.tiktokv.com^
 ||collector-*.px-client.net^
 ||ads*-normal*.zijieapi.com^
+||ad-*.amazonaws.com^
 ||tnc*.zijieapi.com^
 ||tracker.twenga.
 ||rehs.*.hu^
@@ -239,6 +245,7 @@ analytics-*.aasaam.com
 ||sw.vidmoly.
 ||geoloc*.geovisite.ovh^
 ||st-n.ads*-adnow.com^
+||adcs-*.myappsget.com^
 ||cnt.winporn.
 ||ulog*.kwai-pro.com^
 ||cdn-*.gravityfield.ai^
@@ -249,8 +256,10 @@ analytics-*.aasaam.com
 ||logstash-*.radio-canada.ca^
 ||i-*.ci360.sas.com^
 ||app-analytics-*.snapchat.com^
+||api*.amplitude.com^
 ||ulog.*.kwai-pro.com^
 ||api*.batmobi.net^
+||applog*.matrix.easebar.com^
 ||hstats*.hepsiburada.com^
 ||cza*.crazygames.com^
 ||geoloc*.geo20120530.com^
@@ -264,9 +273,11 @@ analytics-*.aasaam.com
 |load.gtm.
 ||ssp*.rtb.beeline.ru^
 ||pixel.archive.
+||api*.moengage.com^
 ||ad*.thisisgame.com^
 ||minitds-*.info^
 ||snowplow-collector-*.amazonaws.com^
+||aan.amazon.*^
 ||ms*.applvn.com^
 ||track-*.hungrypanda.co^
 ||tracking-*.trnox.com^
@@ -278,6 +289,7 @@ analytics-*.aasaam.com
 ||parkdomainreal*.site^
 ||mobiadvert*.livesportmedia.eu^
 ||livetracker.*.pangea-cms.com^
+||analytics*.prezly.com^
 ||collector.xhamster*.
 ||poptraf.
 ||union*.365inews.com^
@@ -298,6 +310,7 @@ analytics-*.aasaam.com
 ||faro-collector-prod-*.grafana.net^
 ||ysdm*.ys137.com.cn^
 ||sgtm.fashionunited.
+||api-*.hismarttv.com^
 ||partner.superbahisaffiliates*.com^
 ||mon-*.lemon8-app.us^
 ||mon-*.lemon8-app.com^
@@ -317,6 +330,7 @@ analytics-*.aasaam.com
 ||customerevents.us-east-*.internal.dradis.netflix.com^
 ||ce-global-track-*.amazonaws.com^
 ||banner*.kinogo.by^
+||ana*.inews24.com^
 ||sock*-goguardian.pusher.com^
 |load.ss.
 ||events-api*.outfit7.com^
@@ -349,6 +363,7 @@ analytics-*.aasaam.com
 ||get-me-wow.
 ||ubt.tracking.shopee.
 ||as*.prog.hu^
+||ad-*.appacc.dbankedge.cn^
 ||cnt.tubeon.
 ||videoclik.
 ||faro.civitai.
@@ -357,6 +372,7 @@ analytics-*.aasaam.com
 ||adx-*.dbankedge.cn^
 ||pixel-*.rubiconproject.com^
 ||mcs-*.lemon8-app.com^
+||agatha-log-service-*.a.run.app^
 ||log-va*.capcutapi.com^
 ||track.tiara.
 ||orbit*.lun.ua^
@@ -368,6 +384,7 @@ analytics-*.aasaam.com
 ||letssex.
 ||ad-host-backup-*.aliyuncs.com^
 ||sonar*.xy.fbcdn.net^
+||ad*.nexage.com^
 ||analytics.ahrefs.
 ||util-*.simply-hentai.com^
 ||collect-elb-*.amazonaws.com^
@@ -380,6 +397,7 @@ analytics-*.aasaam.com
 ||auth-*.hismarttv.com^
 ||videoclick.
 ||broredir*s.site^
+||batchlogging*-eu.truecaller.com^
 ||eum*.instana.io^
 ||report.*.gbqofs.io^
 ||ads*-normal-lq.zijieapi.com^
@@ -391,6 +409,7 @@ analytics-*.aasaam.com
 ||zbb.bbb.*.pics^
 ||flurry.agentportal-*.yahoodns.net^
 ||servo-report.keepstreams.*^
+||analytics.*.sky.com^
 ||vitals-prod-*.run.app^
 ||logreport-global-dual.cool*cloud.com^
 ||htm*.hepsiburada.com^
@@ -402,6 +421,7 @@ analytics-*.aasaam.com
 ||api16-access-ttp*.tiktokpangle-b.us^
 ||rum*.a.trbcdn.net^
 ||analytics-api.dvdfab.
+||analytics-*-nfl.yinzcam.com^
 ||sdk-*.moengage.com^
 ||liveme-sensors-collect2-*.amazonaws.com^
 ||rtlog*.tiktokv.us^
@@ -411,12 +431,14 @@ analytics-*.aasaam.com
 ||host*.ncoi.nl^
 ||lively-collect-elb-*.amazonaws.com^
 ||rum*.cdnvideo.ru^
+||analytics-rollout-*.amazonaws.com^
 ||analytics.chophim.
 ||adservice.google.co.*
 ||u*.takru.com^
 ||rtbimp-loadbalancer-*.amazonaws.com^
 ||www.fuze-sea*.xyz^
 ||edgetrksvc.ebay.
+||adapi*.boomplaymusic.com^
 ||host*.polaroid.com^
 ||eclog*-*.cafe24.com^
 ||mon*.tiktokv.us^
@@ -457,6 +479,7 @@ analytics-*.aasaam.com
 ||e.missav.
 ||log-*.isnssdk.com^
 ||ubacollect-*.cloud.dbankcloud.cn^
+||appanalysis*.banggood.com^
 ||tw-726620180914.*.run.app^
 ||rotaban.
 ||maas-*.phunware.com^
@@ -481,10 +504,12 @@ analytics-*.aasaam.com
 ||polaris*-normal-*.zijieapi.com^
 |a.klaviyo.com^
 ||ad.*.doubleclick.net^
+||analytics*.carambo.la^
 ||ya*.dwstatic.com^
 ||thegreatesthits.
 ||geoloc*.9cd47096ab1495d8d3b18667f6a52b9c.com^
 ||sgtm.wimdu.
+||analytics-v*.eip.telegraph.co.uk^
 ||popunder.
 ||stat.tiara.
 ||fpb1.chinacar.
@@ -501,22 +526,17 @@ analytics-*.aasaam.com
 ||dn*.ixinwei.com^
 ||sd.yhzzzs*.com^
 ||w*.*skwai.com^
-||analytics-*-nfl.yinzcam.com^
 ||ccm*.hamburg-magazin.de^
 ||ads*.dfiles.ru^
 ||stun.*.kugou.com^
-||analytics-rollout-*.amazonaws.com^
-||api-*.hismarttv.com^
 ||admob-app-id-*.firebaseio.com^
 ||qn-*pcdn.cdn.huya.com^
 ||zazgiyoh*.world^
 ||collector-*.us.tvsquared.com^
 ||zazgbqg*.xyz^
-||browser-intake-*-datadoghq.com^
 ||get*bannerads-6egeg2u34q-du.a.run.app^
 ||stats2.*.fdnames.com^
 ||v*.denakop.com^
-||adapi*.boomplaymusic.com^
 ||ads*.zijieapi.com^
 ||opnked*.xyz^
 ||www.xxmh*.com^
@@ -526,12 +546,9 @@ analytics-*.aasaam.com
 ||n*adserv.com^
 ||zbc6hy*.live^
 ||analytics*.clickdimensions.com^
-||batchlogging*-noneu.truecaller.com^
 ||mobileanalytics.*.amazonaws.com^
 ||ads*.dfiles.eu^
 ||ads.*.yahoo.com^
-||ali-bj-pcdn-*.biliapi.net^
-||ana*.inews24.com^
 ||a*.chajiaotong.com^
 ||gads*s.com^
 ||ac*.786ip.com^
@@ -550,7 +567,6 @@ analytics-*.aasaam.com
 ||tupian888.*.bcebos.com^
 ||metric*.rediff.com^
 ||ad*.ettoday.net^
-||ad-*.amazonaws.com^
 ||faro-collector-*.grafana-ops.net^
 ||xy-*pcdn.msstatic.com^
 ||bapi-*.moengage.com^
@@ -561,7 +577,6 @@ analytics-*.aasaam.com
 ||dj1*.online^
 ||sam*.baby-kingdom.com^
 ||ad.*.xiaomi.com^
-||adcs-*.myappsget.com^
 ||fra-*.braze.eu^
 ||us.*.qwadro.com^
 ||aj2*.online^
@@ -576,7 +591,6 @@ analytics-*.aasaam.com
 ||prod.*.analytics.console.aws.a2z.com^
 ||analytics.*.adjust.com^
 ||a*.smlog.co.kr^
-||api*.amplitude.com^
 ||ifengad.*.ifeng.com^
 ||bjkedv*.xyz^
 ||matomo.*.vn^
@@ -584,15 +598,12 @@ analytics-*.aasaam.com
 ||adservice.google.*^
 ||static*.365inews.com^
 ||ad.kisstvshow.*^
-||appanalysis*.banggood.com^
-||applog*.matrix.easebar.com^
 ||widgets.*.webengage.com^
 ||zabdybod*.club^
 ||ads*.depositfiles.com^
 ||ads*.depositfiles.org^
 ||hads*s.com^
 ||aj3*.bid^
-||ad-*.appacc.dbankedge.cn^
 ||aj1*.online^
 ||log*-*.tiktokv.com^
 ||zbc6hye*.xyz^
@@ -600,40 +611,32 @@ analytics-*.aasaam.com
 ||promo-*.vercel.app^
 ||163487*.qmgmw.com^
 ||tblog-*.kgslb.com^
-||agatha-log-service-*.a.run.app^
 ||cdn-adn-*.rayjump.com^
 ||zahrvfbd*.xyz^
 ||log-*.zadn.vn^
-||api*.moengage.com^
 ||bdcpro*.techweb.com.cn^
 ||p2pup*.gamedl.qq.com^
 ||qn-*pcdn.cdn.msstatic.com^
 ||zcchyr*.xyz^
 ||js.*2023*.live^
 ||zaqlovh*.xyz^
-||ad*.zonaplus.tv^
 ||n*adserv.xyz^
 ||piwik.*.vn^
 ||logger-*.dailymotion.com^
 ||adsfilebssdlbig.*.kugou.com^
 ||mautic.*.vn^
 ||bdlm*.hc360.com^
-||ad*.nexage.com^
 ||aj1*.xyz^
-||analytics*.carambo.la^
 ||chat*-ce.chatdealer.jp^
-||aan.amazon.*^
 ||collector-*.px-cloud.net^
 ||iad-*.braze.com^
 ||d*.xinshipu.com^
 ||bjsvp*.space^
-||analytics-v*.eip.telegraph.co.uk^
 ||log-*.previewnetworks.com^
 ||mads*z.com^
 ||gtlpa*.com^
 ||same*.stockstar.com^
 ||admicro*.vcmedia.vn^
-||batchlogging*-eu.truecaller.com^
 ||stats-*.p2pnow.ru^
 ||ad-host-backup-*.*.aliyuncs.com^
 ||yhsfsdv*.com^
@@ -649,8 +652,5 @@ analytics-*.aasaam.com
 ||analytics-ad-*.kgslb.com^
 ||umami-*.sufrah.net^
 ||aj2*.bid^
-||analytics*.prezly.com^
-||attr-logs.*.amazonaws.com^
 ||firebaselogging-*.googleapis.com^
 ||gads*z.com^
-||analytics.*.sky.com^
